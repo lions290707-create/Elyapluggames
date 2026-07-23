@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElyaPlugGames</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <meta name="theme-color" content="#00bfff">
+
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">
+			<img src="images/logo.png" alt="ElyaPlugGames">
+			<h1>ElyaPlugGames<h1>
+		</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О клубе</a></li>
+                <li><a href="prices.html">Цены</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+				<li><a href="todo.html">Планировщик</a></li>
+            </ul>
+        </nav>
+    </div>
+
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2>Добро пожаловать в ElyaPlugGames</h2>
+
+        <p>
+            Современный компьютерный клуб с мощными игровыми ПК,
+            PlayStation 5, быстрым интернетом и уютной атмосферой.
+        </p>
+
+        <a href="prices.html" class="btn">Посмотреть цены</a>
+    </div>
+</section>
+
+<section class="advantages">
+    <div class="container">
+
+        <h2>Наши преимущества</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Мощные ПК</h3>
+                <p>Игровые компьютеры с современными видеокартами.</p>
+            </div>
+
+            <div class="card">
+                <h3>PlayStation 5</h3>
+                <p>Большой выбор популярных игр.</p>
+            </div>
+
+            <div class="card">
+                <h3>Турниры</h3>
+                <p>Регулярные соревнования и призы.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="about-short">
+    <div class="container">
+
+        <h2>Почему выбирают нас?</h2>
+
+        <p>
+            ElyaPlugGames — это место для комфортной игры,
+            общения с друзьями и участия в киберспортивных турнирах.
+            Мы предлагаем современное оборудование,
+            качественный сервис и приятную атмосферу.
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>© 2026 ElyaPlugGames. Все права защищены.</p>
+    </div>
+</footer>
+<script>
+
+if ('serviceWorker' in navigator) {
+
+    window.addEventListener('load', () => {
+
+        navigator.serviceWorker.register('service-worker.js')
+
+        .then(reg => {
+
+            console.log("Service Worker зарегистрирован");
+
+        })
+
+        .catch(err => {
+
+            console.log("Ошибка регистрации", err);
+
+        });
+
+    });
+
+}
+
+</script>
+</body>
+</html>
